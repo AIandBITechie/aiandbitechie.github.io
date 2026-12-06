@@ -12,3 +12,5 @@
 
 /* Technology ribbon follows the approved priority order. */
 .tool-strip .wrap{justify-content:flex-start;gap:16px 30px}.tool-strip span{display:inline-block;max-width:100%}@media(max-width:700px){.tool-strip .wrap{gap:14px 22px}}
+
+.featured-project{display:grid;grid-template-columns:1.1fr 1fr;gap:36px;align-items:center;border:1px solid var(--line,#dfe6e8);border-radius:12px;background:#f3f8f8;padding:32px;margin:0 0 32px}.featured-project h3{font-size:clamp(24px,2.5vw,32px);line-height:1.2;margin:12px 0 18px}.featured-project p{line-height:1.65}.featured-project .project-note{font-size:14px;color:#4f6570}.project-preview{display:block;min-width:0}.project-preview img{display:block;width:100%;height:auto;border-radius:8px;border:1px solid #dae4e8}.featured-project .actions{flex-wrap:wrap}@media(max-width:800px){.featured-project{grid-template-columns:1fr;padding:22px;gap:24px}}
